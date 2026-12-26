@@ -27,18 +27,18 @@
     },
     {
       "id": "station-1",
-      "name": "Nostalgic Bollywood 90s",
-      "url": "https://www.desizoneradio.com/relay3"
-    },
-    {
-      "id": "station-2",
       "name": "Bollywood Classic",
       "url": "https://stream-284.surfernetwork.com/60ef4p33vxquv"
     },
     {
-      "id": "station-3",
+      "id": "station-2",
       "name": "Lata Mangeshkar",
       "url": "https://stream-288.surfernetwork.com/87xam8pf7tzuv"
-    }    
+    },
+    {
+      "id": "station-3",
+      "name": "Nostalgic Bollywood 90s",
+      "url": "https://www.desizoneradio.com/relay3"
+    }
   ]
 }
